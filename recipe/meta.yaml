@@ -3,7 +3,7 @@
 
 package:
   name: r-mirtcat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 26c0de3f0c54b57005a61ba2804fd2361ab2c2fff2281dc73039d9d09292ab77
 
 build:
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
